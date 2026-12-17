@@ -1,0 +1,30 @@
+{
+  "name": "training-center-backend",
+  "version": "1.0.0",
+  "description": "Backend API cung cấp thông tin trung tâm đào tạo tin học và các khóa học (Node.js, Express, MongoDB Atlas)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "mongoose",
+    "render",
+    "rest-api"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}

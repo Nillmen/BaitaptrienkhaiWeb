@@ -1,0 +1,134 @@
+{
+  "info": {
+    "_postman_id": "d8f3473e-90f1-4626-9b56-0f8c1d452026",
+    "name": "Training Center Backend API",
+    "description": "Bộ API kiểm thử Backend Trung tâm Đào tạo Tin học (Node.js + Express + MongoDB Atlas). Thay đổi biến baseUrl sang link Render sau khi deploy.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Kiểm tra trạng thái Server (GET /health)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["health"]
+        }
+      }
+    },
+    {
+      "name": "2. Lấy thông tin trung tâm (GET /api/center)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/center",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "center"]
+        }
+      }
+    },
+    {
+      "name": "3a. Danh sách tất cả khóa học (GET /api/courses)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/courses",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "courses"]
+        }
+      }
+    },
+    {
+      "name": "3b. Lọc các khóa học đang mở (GET /api/courses?status=true)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/courses?status=true",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "courses"],
+          "query": [
+            {
+              "key": "status",
+              "value": "true"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "4a. Xem chi tiết khóa học tồn tại (GET /api/courses/1)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/courses/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "courses", "1"]
+        }
+      }
+    },
+    {
+      "name": "4b. Xem chi tiết khóa học không tồn tại (GET /api/courses/999)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/courses/999",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "courses", "999"]
+        }
+      }
+    },
+    {
+      "name": "5. Tìm kiếm khóa học theo tên (GET /api/courses/search?name=React)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/courses/search?name=React",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "courses", "search"],
+          "query": [
+            {
+              "key": "name",
+              "value": "React"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Mở rộng - Thêm khóa học mới (POST /api/courses)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"courseName\": \"Triển khai Web với Docker & Cloud\",\n  \"duration\": 36,\n  \"tuition\": 3000000,\n  \"description\": \"Đóng gói và triển khai ứng dụng Backend lên Internet.\",\n  \"status\": true\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/courses",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "courses"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+Thuộc tính  Kiểu dữ liệu Mô tả
+id        Number     Mã khóa học courseName  String      Tên khóa học duration    Number     Thời 
+lượng (giờ) tuition     Number     Học phí description   String      Mô tả khóa học status      
+Boolean    Trạng thái mở lớp
+1. Mô tả bài toán
+Một trung tâm đào tạo tin học cần xây dựng một ứng dụng Backend để cung cấp thông
+tin về trung tâm và các khóa học đang được tổ chức.
+Ứng dụng được xây dựng bằng Node.js và Express. Hệ thống cho phép các ứng dụng
+bên ngoài gửi yêu cầu đến máy chủ để lấy thông tin về trung tâm, danh sách khóa học
+và thông tin chi tiết của từng khóa học.
+Ở bài tập này, sinh viên chỉ cần xây dựng Backend và triển khai lên Internet, chưa yêu
+cầu xây dựng giao diện React và kết nối Database.
+2. Thông tin khóa học
+Mỗi khóa học gồm các thuộc tính:
+Dữ liệu khóa học có thể được khai báo bằng mảng đối tượng trong chương trình.
+3. Yêu cầu chức năng
+Chức năng 1: Kiểm tra trạng thái Server
+•  Xây dựng API kiểm tra trạng thái hoạt động.
+•  Khi người dùng gửi yêu cầu, Server trả về thông báo đang hoạt động.
+Endpoint: GET /health
+Chức năng 2: Lấy thông tin trung tâm
+•  Trả về tên trung tâm.
+•  Địa chỉ trung tâm.
+•  Số điện thoại liên hệ.
+•  Email liên hệ.
+Endpoint: GET /api/center
+Chức năng 3: Hiển thị danh sách khóa học
+
+•  Trả về toàn bộ danh sách khóa học.
+•  Mỗi khóa học hiển thị đầy đủ thông tin.
+•  Chỉ cho phép hiển thị các khóa học đang mở nếu có tham số lọc phù hợp.
+Endpoint: GET /api/courses
+Chức năng 4: Xem chi tiết khóa học
+•  Nhận mã khóa học từ URL.
+•  Tìm kiếm khóa học tương ứng.
+•  Nếu tồn tại, trả về thông tin chi tiết.
+•  Nếu không tồn tại, trả về thông báo phù hợp.
+Endpoint: GET /api/courses/:id
+Chức năng 5: Tìm kiếm khóa học
+•  Cho phép tìm kiếm theo tên khóa học.
+•  Không phân biệt chữ hoa và chữ thường.
+•  Trả về danh sách khóa học phù hợp.
+Endpoint: GET /api/courses/search?name=React
+4. Yêu cầu triển khai
+1. Khởi tạo dự án Node.js.
+2. Cài đặt Express.
+3. Xây dựng các API theo yêu cầu.
+4. Kiểm thử bằng Postman.
+5. Đưa mã nguồn lên GitHub.
+6. Triển khai Backend lên Render.
+7. Kiểm tra các API thông qua địa chỉ Internet.
+5. Kết quả cần đạt
+•  Backend hoạt động trên Internet.
+•  Các API trả về dữ liệu JSON chính xác.
+•  Có xử lý trường hợp không tìm thấy khóa học.
+•  Có đường dẫn GitHub và đường dẫn Backend.

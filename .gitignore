@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment variables (KHÔNG đẩy file .env chứa mật khẩu MongoDB lên GitHub)
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
