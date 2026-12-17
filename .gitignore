@@ -13,3 +13,7 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Submission archives
+*.zip
+23110151_NguyenDucTam_BTTrienkhaiWeb/
